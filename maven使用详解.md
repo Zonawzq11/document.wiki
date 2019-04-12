@@ -1,6 +1,6 @@
 ### maven 基础概念扫盲
 
-1.[百度百科]([git与github使用](https://github.com/Zonawzq11/document/wiki/git%E4%B8%8Egithub%E7%9A%84%E4%BD%BF%E7%94%A8))
+1.[git与github使用](https://github.com/Zonawzq11/document/wiki/git%E4%B8%8Egithub%E7%9A%84%E4%BD%BF%E7%94%A8)
 
 ### maven pom 文件的基本标签解释：
 
@@ -55,6 +55,7 @@
 
 解释： 这是一个标签组需要配套使用 <dependency></dependency>  标记你引用的第三方jar,当然也可是你公司的jar 版本库中的jar  
 注意： <dependency></denpendency> 中除了以上基础标签 还可以有 ：
+
 1）
 ---
  <exclusions>
@@ -64,6 +65,7 @@
               <version>1.0.0-SNAPSHOT</version> 
     <exclusion>
  </exclusions> 
+
 ---
 作用：假如你项目需要 log4j.jar  引入的jar 中也使用了 log4j.jar  但是二者的log4j.jar 的版本是冲突的这样你maven 就会报版本冲突
 这样这个标签就是让你引入的jar 中忽略 你工程中jar 的版本。
