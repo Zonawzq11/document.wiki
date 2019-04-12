@@ -1,6 +1,6 @@
 ### maven 基础概念扫盲
 
-1.[git与github使用](https://github.com/Zonawzq11/document/wiki/git%E4%B8%8Egithub%E7%9A%84%E4%BD%BF%E7%94%A8)
+1.[maven](https://baike.baidu.com/item/Maven/6094909?fr=aladdin)
 
 ### maven pom 文件的基本标签解释：
 
