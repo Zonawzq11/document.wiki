@@ -1,6 +1,6 @@
 ### maven 基础概念扫盲
 
-1.[maven](https://baike.baidu.com/item/Maven/6094909?fr=aladdin)
+1.[maven基本概念](https://baike.baidu.com/item/Maven/6094909?fr=aladdin)
 
 ### maven pom 文件的基本标签解释：
 
