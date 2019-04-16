@@ -1,6 +1,6 @@
 ### 
 
-1.javavip-mind : https://www.processon.com/view/link/5c88be8fe4b0afc744100f33#map
+1.java 架构图谱 : https://www.processon.com/view/link/5c88be8fe4b0afc744100f33#map
 
 2.idea 破解教程：https://blog.csdn.net/qq_40914991/article/details/85543575
 
