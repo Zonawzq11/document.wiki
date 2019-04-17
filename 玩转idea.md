@@ -7,9 +7,13 @@
 
 sougou 输入法冲突的解决方案：
 
-选中如下图文件->鼠标右键单击——>选中属性->系统快捷键
+选中如下图文件->鼠标右键单击——>选中属性设置->高级->系统功能快捷键
 
 ![sougou](https://github.com/Zonawzq11/picture/blob/master/sougou.png)
+
+属性文件如下：
+
+![sougoushuxing ](https://github.com/Zonawzq11/picture/blob/master/sougou%E5%B1%AC%E6%80%A7.png)
 
 
 3）搜索文件  ctrl + shirt + N
