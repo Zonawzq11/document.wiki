@@ -7,7 +7,7 @@
 
 sougou 输入法冲突的解决方案：
 
-选中如下图文件->鼠标右键单击——>选中属性设置->高级->系统功能快捷键
+选中如下图文件->鼠标右键单击——>选中属性设置->高级->系统功能快捷键-> 把ctrl + shirt + f 快捷键取消 =》 恭喜 idea 的全局搜索能能用了
 
 ![sougou](https://github.com/Zonawzq11/picture/blob/master/sougou.png)
 
