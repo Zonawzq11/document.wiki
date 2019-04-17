@@ -7,7 +7,9 @@
 
 sougou 输入法冲突的解决方案：
 
-1）选中
+选中如下图文件->鼠标右键单击——>选中属性->系统快捷键
+
+![sougou](https://github.com/Zonawzq11/picture/blob/master/sougou.png)
 
 
 3）搜索文件  ctrl + shirt + N
