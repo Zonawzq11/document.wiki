@@ -28,3 +28,5 @@ sougou 输入法冲突的解决方案：
 #### 6）格式化代码： Ctrl + Alt + L （整理代码格式）
 
 ####   7）返回上一次操作位置 ctrl + alt  + 左右建
+
+###  8) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
