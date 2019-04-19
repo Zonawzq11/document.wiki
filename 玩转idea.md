@@ -29,4 +29,4 @@ sougou 输入法冲突的解决方案：
 
 ####   7）返回上一次操作位置 ctrl + alt  + 左右建
 
-###  8) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+####  8) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
