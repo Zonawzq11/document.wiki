@@ -20,7 +20,7 @@ sougou 输入法冲突的解决方案：
 ---
 
 
-####  3） 大小写切换   ctrl + shirt + u
+####  3） 代码大小写转换   ctrl + shirt + u
 
 ####  4）格式化代码： Ctrl + Alt + L （整理代码格式）
 
@@ -28,10 +28,10 @@ sougou 输入法冲突的解决方案：
 
 ###   6） 选中方法或变量  ctrl + alt + b   跳转实现方法处或者变量处
 
-###   ) 查看当前类的继承树  Ctrl + h  
+###   7) 查看当前类的继承树  Ctrl + h  
 
-###   ) 查看当前类中方法列表  alt + 7 或点击 左侧边栏的 structure  
+###   8) 查看当前类中方法列表  alt + 7 或点击 左侧边栏的 structure  
 
-####  6) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+####  9) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
 
-####  7） 查看依赖树->  pom （右键）->diagram
+####  10） 查看依赖树->  pom （右键）->diagram
