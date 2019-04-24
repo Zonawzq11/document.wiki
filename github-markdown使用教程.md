@@ -1,4 +1,6 @@
-[markdown 使用教程](https://www.cnblogs.com/nosqlcoco/p/5895940.html)
+这里是markdown 扫盲教程：[markdown 使用教程](https://www.cnblogs.com/nosqlcoco/p/5895940.html)
+
+下方是github 使用markdown 需要注意的地方
 
 ### github 使用markdown 
 
