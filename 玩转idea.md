@@ -1,6 +1,6 @@
 ###  针对网上的idea 给出快捷键太多一时间找不到自己想要的问题，特此列出工作中的常用快捷键
 
-#### 1）查看接口的实现类 ctrl + shirt + N
+#### 1）快速查找类   ctrl + shirt + N  
 
 ---
 
@@ -19,14 +19,19 @@ sougou 输入法冲突的解决方案：
 
 ---
 
-#### 3）搜索文件  ctrl + shirt + N
 
-####  4） 查看依赖树->  pom （右键）->diagram
+####  3） 大小写切换   ctrl + shirt + u
 
-####  5） 大小写切换   ctrl + shirt + u
+####  4）格式化代码： Ctrl + Alt + L （整理代码格式）
 
-#### 6）格式化代码： Ctrl + Alt + L （整理代码格式）
+####   5）返回上一次操作位置 ctrl + alt  + 左右建
 
-####   7）返回上一次操作位置 ctrl + alt  + 左右建
+###   6） 选中方法或变量  ctrl + alt + b   跳转实现方法处或者变量处
 
-####  8) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+###   ) 查看当前类的继承树  Ctrl + h  
+
+###   ) 查看当前类中方法列表  alt + 7 或点击 左侧边栏的 structure  
+
+####  6) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+
+####  7） 查看依赖树->  pom （右键）->diagram
