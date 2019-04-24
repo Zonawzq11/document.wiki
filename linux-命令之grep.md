@@ -6,4 +6,8 @@ grep家族总共有三个：grep，egrep，fgrep
 
 [grep 命令详解](https://www.cnblogs.com/flyor/p/6411140.html)
 
+工作中用到的grep命令
+
+1.ls -all |grep .jar  查看当前目录下所有jar 信息
+
 
