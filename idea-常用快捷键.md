@@ -28,10 +28,12 @@ sougou 输入法冲突的解决方案：
 
 ###   6） 选中方法或变量  ctrl + alt + b   跳转实现方法处或者变量处
 
-###   7) 查看当前类的继承树  Ctrl + h  
+###   7）选中方法  查看当前方法在哪使用了  ctrl + alt + f7
 
-###   8) 查看当前类中方法列表  alt + 7 或点击 左侧边栏的 structure  
+###   8) 查看当前类的继承树  Ctrl + h  
 
-####  9) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+###   9) 查看当前类中方法列表  alt + 7 或点击 左侧边栏的 structure  
 
-####  10） 查看依赖树->  pom （右键）->diagram
+####  10) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
+
+####  11） 查看依赖树->  pom （右键）->diagram
