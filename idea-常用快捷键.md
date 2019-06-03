@@ -39,3 +39,4 @@ sougou 输入法冲突的解决方案：
 ####  10) 生成构造方法，get,set 方法，equals() and hashCode() ,toString() 等等方法的快捷键 alt + insert 键
 
 ####  11） 查看依赖树->  pom （右键）->diagram
+   或者  maven 管理->(点击工程右键)  show  Dependencies
